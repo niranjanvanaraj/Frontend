@@ -25,7 +25,7 @@ const Addproduct = () => {
   }
   const handle_submit = (e)=>{
     e.preventDefault ();
-    axios.post("http://localhost:4000/Addproducts", product)
+    axios.post("https://backend-c8az.onrender.com/Addproducts", product)
     console.log(product)
   }
   

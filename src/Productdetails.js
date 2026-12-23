@@ -8,7 +8,7 @@ const Productdetails = () => {
 
 
     useEffect(() => {
-        axios.get("http://localhost:4000/Addproducts")
+        axios.get("https://backend-c8az.onrender.com/Addproducts")
             .then((res) => {
                 const selected = res.data.find((item) => item._id === id)
                 setProduct(selected)

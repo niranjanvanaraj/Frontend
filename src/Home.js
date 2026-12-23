@@ -27,7 +27,7 @@ const Home = () => {
   const [product, setproduct] = useState([])
 
   useEffect((req, res) => {
-    axios.get("http://localhost:4000/Addproducts")
+    axios.get("https://backend-c8az.onrender.com/Addproducts")
       .then((res) => setproduct(res.data))
   }, [])
 

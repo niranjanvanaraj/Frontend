@@ -10,7 +10,7 @@ const Shop = () => {
 
   useEffect(() => {
     axios
-      .get("http://localhost:4000/Addproducts")
+      .get("https://backend-c8az.onrender.com/Addproducts")
       .then((res) => setproduct(res.data))
       .catch((err) => console.error("Error fetching products:", err));
   }, []);
