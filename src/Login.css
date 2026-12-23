@@ -1,0 +1,29 @@
+.send_otp {
+    background-color: black;
+    color: white;
+    border-radius: 25px;
+    height: 60px;
+    width: 300px;
+    font-size: larger;
+    margin : 7%
+}
+
+
+.login_paper{
+    height: 320px;
+    margin-top: 7%;
+    width: 450px;
+    margin-left: 29%;
+    padding: 10px;
+    padding-left : 55px;
+}
+
+.login_footer{
+    font-size: smaller;
+}
+
+.login_input{
+    height: 30px;
+    width: 300px;
+    border-radius: 5px;
+}

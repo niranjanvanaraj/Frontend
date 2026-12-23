@@ -1,0 +1,26 @@
+.shop_data{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    justify-content: space-around;
+}
+.buy_button{
+    background-color: black;
+    color: white;
+    border-radius: 15%;
+    border-color: gray;
+    margin-left: 9%;
+    margin-top: 5%;
+    height: 10%;
+    width: 25%;
+}
+
+.shop_container{
+    display: grid;
+    grid-template-columns: auto auto ;
+}
+.category_options{
+    display : flex;
+    flex-direction: column;
+    border: 1px solid gray;
+    width: 10%;
+}

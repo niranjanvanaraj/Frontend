@@ -1,0 +1,21 @@
+.more_less_btn{
+    background-color: black;
+    color: white;
+    height: 60px;
+    width: 100px;
+    font-size: larger;
+    margin-left: 45%;
+    margin-top: 5%;
+    margin-bottom: 5%;
+}
+.shop_data{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+    justify-content: space-around;
+}
+
+.home_header{
+    text-align: center;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 320%;
+}

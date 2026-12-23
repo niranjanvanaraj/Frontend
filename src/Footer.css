@@ -1,0 +1,31 @@
+.footer_container{
+    display:grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    background-color: black;
+    color: white;
+    height: 400px;
+    margin-top: 10%;
+    border-radius: 20px;
+    padding: 20px;
+    padding-left: 50px;
+
+}
+
+.column_3_data{
+    padding-left: 30px;
+}
+
+.column_1_icon{
+    background-color: white;
+    color: black;
+    height: 20px;
+    width: 20px;
+    margin-top: 1%;
+    padding: 1%;
+    border-radius: 15%;
+}
+
+.footer_bottom{
+    padding-top: 20px;
+    font-size: smaller;
+}
