@@ -26,7 +26,7 @@ const Shop = () => {
     }
 
     localStorage.setItem("cart", JSON.stringify(existingCart));
-    navigate("/Cart/${i._id}");
+    navigate(`/Cart/${i._id}`);
   };
 
   return (
